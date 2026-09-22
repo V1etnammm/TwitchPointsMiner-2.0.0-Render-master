@@ -109,12 +109,11 @@ twitch_miner = TwitchChannelPointsMiner(
 twitch_miner.mine(
     [
        Streamer("oisadako", settings=StreamerSettings(follow_raid=True , claim_drops=True  , watch_streak=True)),
+       Streamer("dur04kaaaa", settings=StreamerSettings(follow_raid=True , claim_drops=True  , watch_streak=True)),
        Streamer("roryshiyo", settings=StreamerSettings(follow_raid=True , claim_drops=True  , watch_streak=True)),
        Streamer("LekkoApteka", settings=StreamerSettings(follow_raid=True , claim_drops=True  , watch_streak=True)),
        Streamer("oii_kawa", settings=StreamerSettings(follow_raid=True , claim_drops=True  , watch_streak=True)),
-       Streamer("HenmiMori", settings=StreamerSettings(follow_raid=True , claim_drops=True  , watch_streak=True)),
        Streamer("taurosow", settings=StreamerSettings(follow_raid=True , claim_drops=True  , watch_streak=True)),
-       Streamer("sanrx_x", settings=StreamerSettings(follow_raid=True , claim_drops=True  , watch_streak=True)),
        Streamer("batislav", settings=StreamerSettings(follow_raid=True , claim_drops=True  , watch_streak=True)),
        Streamer("Txao", settings=StreamerSettings(follow_raid=True , claim_drops=True  , watch_streak=True)),
        Streamer("bezp", settings=StreamerSettings(follow_raid=True , claim_drops=True  , watch_streak=True)),
